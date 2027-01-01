@@ -1,0 +1,2 @@
+# flatpak/office.txt — офисный слой, заполняется на этапе 3
+# (после обкатки base+home; см. docs/acceptance-checklist.md).

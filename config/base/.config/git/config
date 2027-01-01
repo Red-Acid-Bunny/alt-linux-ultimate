@@ -1,0 +1,17 @@
+# ~/.config/git/config — git читает его, если ~/.gitconfig отсутствует.
+[init]
+    defaultBranch = main
+[core]
+    editor = nvim
+[alias]
+    st = status -sb
+    lg = log --oneline --graph --decorate --all
+    last = log -1 --stat
+[diff]
+    tool = vimdiff
+[pull]
+    ff = only
+# Персональные данные (не секреты) — заполни здесь же, в репо:
+[user]
+    name = TODO Твоё Имя
+    email = TODO mail@example.com

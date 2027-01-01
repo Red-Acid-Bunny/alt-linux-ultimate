@@ -1,0 +1,21 @@
+# backup-excludes.txt — исключения rsync для backup.sh (синтаксис rsync exclude)
+# Кэши и временные файлы — восстанавливаются автоматически
+.cache/
+.local/share/Trash/
+# Контейнеры podman: образы пересоздаются distrobox assemble.
+# box-home'ы (~/.local/state/distrobox/) НЕ исключены — там проекты и конфиги.
+.local/share/containers/
+# Диски виртуалок — большие; нужные копировать вручную
+.local/share/libvirt/images/
+*.qcow2
+*.vdi
+*.iso
+# Syncthing: индексы пересоздаются сами; конфиг ~/.config/syncthing сохраняем
+.local/state/syncthing/
+# Служебное
+.stfolder/
+.stignore
+# Собственные бэкапы установщика
+.local/share/preset-backup/
+# Кэши flatpak-приложений (конфиги ~/.var/app/* сохраняем)
+.var/app/*/cache/

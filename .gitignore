@@ -1,0 +1,5 @@
+.stfolder/
+.stignore
+*.swp
+*~
+*.kate-swp

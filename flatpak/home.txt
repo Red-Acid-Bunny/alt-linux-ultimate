@@ -1,0 +1,19 @@
+# ============================================================================
+# flatpak/home.txt — пользовательские приложения ноутбука (Flathub, --user).
+# ============================================================================
+
+# --- браузер
+com.github.zen_browser.zen   # основной браузер (если ID поменялся: flatpak search zen)
+                             # поиск по умолчанию сменить на Яндекс в настройках
+
+# --- заметки и пароли
+us.obsidian.Obsidian         # хранилища держать в ~/Documents (попадают в бэкап)
+org.keepassxc.KeePassXC      # база .kdbx — в ~/Documents/sync/ (гонит syncthing)
+
+# --- Wine для MS Office (план A)
+com.usebottles.bottles       # Word/Excel 2016; реальность Wine: 2021/365 ненадёжны,
+                             # Visio не работает → план B: Windows VM (virt-manager)
+
+# --- запасной вариант LibreOffice (полный набор, ~1.5 ГБ; если LibreOffice
+#     в боксе [work] начнёт бесить — раскомментируй и закоммить):
+# org.libreoffice.LibreOffice
